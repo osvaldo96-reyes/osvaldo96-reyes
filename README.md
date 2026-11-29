@@ -50,6 +50,7 @@
 |---|---|---|
 | [**flask-production-template**](https://github.com/osvaldo96-reyes/flask-production-template) | Flask en producción: Docker endurecido (no-root, read-only), Nginx con rate limit, PostgreSQL, healthchecks liveness/readiness, métricas Prometheus multiproceso, logs JSON con request id. Pipeline que prueba, escanea y **publica la imagen en GHCR**. | [![CI/CD](https://github.com/osvaldo96-reyes/flask-production-template/actions/workflows/ci.yml/badge.svg)](https://github.com/osvaldo96-reyes/flask-production-template/actions/workflows/ci.yml) |
 | [**streaming-rtmp-webrtc-stack**](https://github.com/osvaldo96-reyes/streaming-rtmp-webrtc-stack) | Video en vivo de OBS al navegador en menos de 1 s: SRS, relay FFmpeg y OvenMediaEngine con Docker Compose. CI con prueba de punta a punta del pipeline de video. | [![CI](https://github.com/osvaldo96-reyes/streaming-rtmp-webrtc-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/osvaldo96-reyes/streaming-rtmp-webrtc-stack/actions/workflows/ci.yml) |
+| [**pdf-toolkit**](https://github.com/osvaldo96-reyes/pdf-toolkit) | CLI en Python que automatiza oficios escaneados: extrae folios con regex a Excel, divide un PDF en un archivo por folio y une carátulas con acuses por número. Tests en Windows y Linux, y CI que **compila un `.exe` y lo publica en Releases**. | [![CI](https://github.com/osvaldo96-reyes/pdf-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/osvaldo96-reyes/pdf-toolkit/actions/workflows/ci.yml) |
 
 ### 💼 Proyectos profesionales
 
